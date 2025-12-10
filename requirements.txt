@@ -7,3 +7,6 @@ openpyxl
 rapidfuzz
 pyparsing
 tqdm
+ipywidgets
+tensorboard
+lxml

@@ -104,8 +104,7 @@ def predict_single_table(model, tokenizer, df, device):
             attention_mask=inputs["attention_mask"],
             token_type_ids=inputs["token_type_ids"]
         )
-        # 获取预测 ID
-        preds = torch.argmax(logits, dim=2).squeeze().cpu().numpy() # shape: (seq_len,)
+        preds = torch.argmax(logits, dim=-1).squeeze(0).cpu().numpy()
     
     # 4. 将 Token 级预测映射回 单元格 (Row, Col)
     token_type_ids = inputs["token_type_ids"].squeeze().cpu().numpy()
@@ -203,10 +202,9 @@ def save_to_excel(results, output_path):
     print(f"处理完成！文件已保存至: {output_path}")
 
 def main():
-    # --- 配置路径 ---
-    MODEL_PATH = "./tapas_package_parser_final"  # 训练好模型的保存路径
-    HTML_DIR = 'labels/tapas_QFN_1127/pkg' #"labels/tapas_QFP_SC_1127/pkg" # 待预测的 HTML 文件夹
-    OUTPUT_XLSX = "labels/tapas_QFN_1127/tapas_pred_QFN_1127.xlsx"
+    MODEL_PATH = "runs/train_tapas_logs/20251210_165734/final_model"  # 训练好模型的保存路径
+    HTML_DIR = 'labels/pkg' #"labels/tapas_QFP_SC_1127/pkg" # 待预测的 HTML 文件夹
+    OUTPUT_XLSX = "tapas_pred_QFN_1127.xlsx"
     
     # 检查设备
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")

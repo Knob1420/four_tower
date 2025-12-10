@@ -285,8 +285,8 @@ def process_excel_compression(input_path, output_path):
 # ==========================================
 if __name__ == '__main__':
     
-    input_path = "labels/tapas_QFN_1127/tapas_pred_QFN_1127.xlsx"#"labels/tapas_QFP_SC_1127/annotated_pkg_tables_fixed_8500.xlsx" # 你的原始文件
-    output_path = "labels/tapas_QFN_1127/QFN_1127_compressed.xlsx" #"labels/tapas_QFP_SC_1127/annotated_pkg_tables_fixed_8500_compressed.xlsx" # 输出文件
+    input_path = "annotated_pkg_tables_fixed_8500.xlsx" # 你的原始文件
+    output_path = "annotated_pkg_tables_fixed_8500_compressed.xlsx" # 输出文件
     
     if os.path.exists(input_path):
         process_excel_compression(input_path, output_path)
