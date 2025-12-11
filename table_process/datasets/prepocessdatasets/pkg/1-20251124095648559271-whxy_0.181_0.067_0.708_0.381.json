@@ -1,0 +1,37 @@
+{
+    "is_package_table": true,
+    "cells": [
+        {
+            "row": 0,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 1,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 1,
+            "col": 0,
+            "label": "HEADER_MODEL"
+        },
+        {
+            "row": 1,
+            "col": 1,
+            "label": "HEADER_MODEL"
+        },
+        {
+            "row": 2,
+            "col": 0,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 1,
+            "label": "DATA_VALUE"
+        }
+    ],
+    "source": "labels/QFN_1123_a2/QFN_1123_a2/000187_0.0891_C122479_DC-DC电源芯片_TLV62130RGTR_规格书_wj333292_RealScore_0.9109_Page_38.jpg",
+    "symbols": []
+}

@@ -1,0 +1,192 @@
+{
+    "is_package_table": true,
+    "cells": [
+        {
+            "row": 0,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 1,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 0,
+            "col": 2,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 0,
+            "col": 3,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 0,
+            "col": 4,
+            "label": "HEADER_TOLERANCE"
+        },
+        {
+            "row": 1,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 1,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 1,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 2,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 3,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 3,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 3,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 3,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 4,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 4,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 4,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 5,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 5,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 5,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 5,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 6,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 6,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 6,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 6,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 7,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 7,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 7,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 7,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 8,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 8,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 8,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 8,
+            "col": 3,
+            "label": "DATA_VALUE"
+        }
+    ],
+    "source": "labels/QFN_1123_a2/QFN_1123_a2/000286_0.1853_C1338875_单片机(MCU-MPU-SOC)_ATSAMD20J17A-MU_规格书_MICROCHIP(美国微芯)单片机(MCU_MPU_SOC)规格书_RealScore_0.8147_Page_41.jpg",
+    "symbols": [
+        "E",
+        "e",
+        "J",
+        "L",
+        "E2",
+        "D2",
+        "A",
+        "b",
+        "D"
+    ]
+}

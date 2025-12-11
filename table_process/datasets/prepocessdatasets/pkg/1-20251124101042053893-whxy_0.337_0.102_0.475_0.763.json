@@ -1,0 +1,52 @@
+{
+    "is_package_table": true,
+    "cells": [
+        {
+            "row": 0,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 1,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 2,
+            "label": "HEADER_UNIT"
+        },
+        {
+            "row": 1,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 1,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 2,
+            "col": 1,
+            "label": "DATA_VALUE"
+        }
+    ],
+    "source": "labels/QFN_1123_a2/QFN_1123_a2/C910374_无线收发芯片_TLSR8251F512ET48_规格书_Telink(泰凌微电子)无线收发芯片规格书_23.jpg",
+    "symbols": [
+        "E",
+        "e",
+        "L",
+        "E2",
+        "D2",
+        "A",
+        "b",
+        "A1",
+        "D"
+    ]
+}

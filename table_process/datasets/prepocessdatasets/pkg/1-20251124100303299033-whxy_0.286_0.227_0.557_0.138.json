@@ -1,0 +1,337 @@
+{
+    "is_package_table": true,
+    "cells": [
+        {
+            "row": 2,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 2,
+            "col": 1,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 2,
+            "col": 2,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 2,
+            "col": 3,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 3,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 3,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 3,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 3,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 4,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 4,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 4,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 4,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 5,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 5,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 5,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 5,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 6,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 6,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 6,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 6,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 7,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 7,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 7,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 7,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 8,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 8,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 8,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 8,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 9,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 9,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 9,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 9,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 10,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 10,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 10,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 10,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 11,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 11,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 11,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 11,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 12,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 12,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 12,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 12,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 13,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 13,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 13,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 13,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 14,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 14,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 14,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 14,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 15,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 15,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 15,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 15,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 16,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 16,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 16,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 16,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 17,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 17,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 17,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 17,
+            "col": 3,
+            "label": "DATA_VALUE"
+        }
+    ],
+    "source": "labels/QFN_1123_a2/QFN_1123_a2/C41427633_单片机(MCU-MPU-SOC)_AI8H8K64U-45I-QFN32_规格书_（已压缩）AI8-20250715.pdf_704.jpg",
+    "symbols": [
+        "D (4mm)",
+        "A(0.75mm)",
+        "E(4mm)",
+        "D2 (2.7mm)",
+        "e(0.4mm)",
+        "L(0.4mm)",
+        "E2(2.7mm)",
+        "A1",
+        "b(0.20mm)"
+    ]
+}

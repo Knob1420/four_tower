@@ -1,0 +1,27 @@
+{
+    "is_package_table": true,
+    "cells": [
+        {
+            "row": 0,
+            "col": 0,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 0,
+            "col": 1,
+            "label": "HEADER_UNIT"
+        }
+    ],
+    "source": "labels/QFN_1123_a2/QFN_1123_a2/C2151732_无线收发芯片_ATSAMR21E18A-MFT_规格书_wj105618_1110.jpg",
+    "symbols": [
+        "E",
+        "e",
+        "L",
+        "D1",
+        "A",
+        "b",
+        "E1",
+        "A1",
+        "D"
+    ]
+}

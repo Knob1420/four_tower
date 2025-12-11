@@ -1,0 +1,483 @@
+{
+    "is_package_table": true,
+    "cells": [
+        {
+            "row": 0,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 1,
+            "label": "HEADER_UNIT"
+        },
+        {
+            "row": 0,
+            "col": 2,
+            "label": "HEADER_UNIT"
+        },
+        {
+            "row": 0,
+            "col": 3,
+            "label": "HEADER_UNIT"
+        },
+        {
+            "row": 0,
+            "col": 4,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 1,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 1,
+            "col": 1,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 1,
+            "col": 2,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 1,
+            "col": 3,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 1,
+            "col": 4,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 2,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 2,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 4,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 3,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 3,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 4,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 4,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 4,
+            "col": 4,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 5,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 5,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 5,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 5,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 5,
+            "col": 4,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 6,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 6,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 6,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 6,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 6,
+            "col": 4,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 7,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 7,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 7,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 7,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 8,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 8,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 8,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 8,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 8,
+            "col": 4,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 9,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 9,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 9,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 9,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 9,
+            "col": 4,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 10,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 10,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 10,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 10,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 11,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 11,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 11,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 11,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 11,
+            "col": 4,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 12,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 12,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 12,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 12,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 12,
+            "col": 4,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 13,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 13,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 13,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 13,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 14,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 14,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 15,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 15,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 15,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 15,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 15,
+            "col": 4,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 16,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 16,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 16,
+            "col": 4,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 17,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 17,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 17,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 17,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 17,
+            "col": 4,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 18,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 18,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 18,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 18,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 18,
+            "col": 4,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 19,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 19,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 19,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 19,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 19,
+            "col": 4,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 20,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 20,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 20,
+            "col": 4,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 21,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 21,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 21,
+            "col": 4,
+            "label": "DATA_VALUE"
+        }
+    ],
+    "source": "labels/QFN_1123_a2/QFN_1123_a2/3911A00V◆3911A00V◆RENESAS_ISL6327IRZ-T◆3911A00V INTERSIL ISL6327IRZ-T◆ISL6327_31.jpg",
+    "symbols": [
+        "E",
+        "e",
+        "L",
+        "E2",
+        "N",
+        "D2",
+        "A",
+        "b",
+        "A1",
+        "D"
+    ]
+}
