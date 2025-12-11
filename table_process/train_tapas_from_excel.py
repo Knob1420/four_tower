@@ -399,11 +399,11 @@ def augment_data(data_list):
 if __name__ == "__main__":
     # 标签定义
     label_list = [
+        "DEFAULT" ,
         "HEADER_PARAM", 
         "HEADER_MODEL", 
         "HEADER_RANGE", 
         "HEADER_UNIT",
-        "DEFAULT" 
     ]
 
     label2id = {label: i for i, label in enumerate(label_list)}
