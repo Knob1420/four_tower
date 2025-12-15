@@ -1,0 +1,9 @@
+openai
+numpy
+pandas
+pillow
+opencv-python
+piexif
+openpyxl
+labelme
+tqdm
