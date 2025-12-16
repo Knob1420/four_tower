@@ -241,7 +241,7 @@ def main():
             
             # 通常一个文件只有一个主表格，取第一个
             df = dfs[0]
-            
+            df = df.fillna("")
             # 预测
             pred_labels = predict_single_table(model, tokenizer, df, device)
             
