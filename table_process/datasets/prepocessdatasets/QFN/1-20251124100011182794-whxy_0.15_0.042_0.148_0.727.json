@@ -1,0 +1,37 @@
+{
+    "is_package_table": true,
+    "cells": [
+        {
+            "row": 0,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 0,
+            "col": 2,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 3,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 4,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 1,
+            "col": 1,
+            "label": "DATA_VALUE"
+        }
+    ],
+    "source": "labels/QFN_1123_a2/QFN_1123_a2/3913K00N◆3913K00N◆RENESAS_9DBL0252CKILFT◆REN_9DBL02x2-9DBL04x2-9DBL06x1-9DBL08x1C_DST_20220725_31.jpg",
+    "symbols": []
+}

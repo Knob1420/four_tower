@@ -1,0 +1,37 @@
+{
+    "is_package_table": true,
+    "cells": [
+        {
+            "row": 0,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 1,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 1,
+            "col": 0,
+            "label": "HEADER_MODEL"
+        },
+        {
+            "row": 1,
+            "col": 1,
+            "label": "HEADER_MODEL"
+        },
+        {
+            "row": 2,
+            "col": 0,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 1,
+            "label": "DATA_VALUE"
+        }
+    ],
+    "source": "labels/QFN_1123_a2/QFN_1123_a2/C90500_数模转换芯片DAC_DAC161S997RGHR_规格书_wj251267_35.jpg",
+    "symbols": []
+}

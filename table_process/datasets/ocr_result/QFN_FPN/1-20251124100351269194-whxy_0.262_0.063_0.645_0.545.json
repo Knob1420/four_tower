@@ -1,0 +1,27 @@
+{
+    "is_package_table": true,
+    "cells": [
+        {
+            "row": 5,
+            "col": 0,
+            "label": "HEADER_UNIT"
+        },
+        {
+            "row": 6,
+            "col": 0,
+            "label": "HEADER_UNIT"
+        }
+    ],
+    "source": "labels/QFN_1123_a2/QFN_1123_a2/C48596_其他接口_SSD2828QN4R_规格书_wj73954_165.jpg",
+    "symbols": [
+        "E",
+        "e",
+        "J",
+        "K",
+        "L",
+        "A",
+        "b",
+        "A1",
+        "D"
+    ]
+}

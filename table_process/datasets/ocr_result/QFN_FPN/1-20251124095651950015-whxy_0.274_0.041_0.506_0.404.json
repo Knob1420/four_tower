@@ -1,0 +1,59 @@
+{
+    "is_package_table": true,
+    "cells": [
+        {
+            "row": 0,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 1,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 0,
+            "col": 2,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 0,
+            "col": 3,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 0,
+            "col": 4,
+            "label": "HEADER_UNIT"
+        },
+        {
+            "row": 1,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 1,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 1,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 1,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 1,
+            "col": 4,
+            "label": "HEADER_UNIT"
+        }
+    ],
+    "source": "labels/QFN_1123_a2/QFN_1123_a2/000190_0.1214_C122898_无线收发芯片_AX5043-1-TA05_规格书_onsemi(安森美)无线收发芯片 规格书_RealScore_0.8786_Page_44.jpg",
+    "symbols": [
+        "A"
+    ]
+}

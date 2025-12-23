@@ -1,0 +1,247 @@
+{
+    "is_package_table": true,
+    "cells": [
+        {
+            "row": 0,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 1,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 2,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 3,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 4,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 5,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 6,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 7,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 8,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 9,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 10,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 11,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 12,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 13,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 14,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 0,
+            "col": 15,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 1,
+            "col": 0,
+            "label": "HEADER_PARAM"
+        },
+        {
+            "row": 1,
+            "col": 1,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 1,
+            "col": 2,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 1,
+            "col": 3,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 1,
+            "col": 4,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 1,
+            "col": 5,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 1,
+            "col": 6,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 1,
+            "col": 7,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 1,
+            "col": 8,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 1,
+            "col": 9,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 1,
+            "col": 10,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 1,
+            "col": 11,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 1,
+            "col": 12,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 1,
+            "col": 13,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 1,
+            "col": 14,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 1,
+            "col": 15,
+            "label": "HEADER_MODEL"
+        },
+        {
+            "row": 2,
+            "col": 1,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 2,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 3,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 4,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 5,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 6,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 7,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 8,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 9,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 10,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 11,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 12,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 13,
+            "label": "DATA_VALUE"
+        },
+        {
+            "row": 2,
+            "col": 14,
+            "label": "DATA_VALUE"
+        }
+    ],
+    "source": "labels/QFN_1123_a2/QFN_1123_a2/000246_0.0887_C133058_单片机(MCU-MPU-SOC)_FT932Q-T_规格书_wj1523557_RealScore_0.9113_Page_58.jpg",
+    "symbols": [
+        "E",
+        "e",
+        "L",
+        "E2",
+        "D2",
+        "A",
+        "b",
+        "A1",
+        "D"
+    ]
+}

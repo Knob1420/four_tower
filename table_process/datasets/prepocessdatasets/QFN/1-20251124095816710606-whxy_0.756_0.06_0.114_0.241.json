@@ -1,0 +1,57 @@
+{
+    "is_package_table": true,
+    "cells": [
+        {
+            "row": 0,
+            "col": 0,
+            "label": "HEADER_MODEL"
+        },
+        {
+            "row": 0,
+            "col": 1,
+            "label": "HEADER_MODEL"
+        },
+        {
+            "row": 0,
+            "col": 2,
+            "label": "HEADER_MODEL"
+        },
+        {
+            "row": 0,
+            "col": 3,
+            "label": "HEADER_ATTR"
+        },
+        {
+            "row": 1,
+            "col": 0,
+            "label": "HEADER_MODEL"
+        },
+        {
+            "row": 1,
+            "col": 1,
+            "label": "HEADER_MODEL"
+        },
+        {
+            "row": 1,
+            "col": 2,
+            "label": "HEADER_MODEL"
+        },
+        {
+            "row": 1,
+            "col": 3,
+            "label": "DATA_VALUE"
+        }
+    ],
+    "source": "labels/QFN_1123_a2/QFN_1123_a2/000358_0.1376_C1342652_单片机(MCU-MPU-SOC)_R5F11CBCMNA#U0_规格书_wj896051_RealScore_0.8624_Page_107.jpg",
+    "symbols": [
+        "HD",
+        "HE",
+        "e",
+        "Lp",
+        "E2",
+        "D2",
+        "A",
+        "b",
+        "A1"
+    ]
+}
