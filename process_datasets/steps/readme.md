@@ -10,18 +10,25 @@ pip install -r requirements.txt
 
 ```python
 python steps/flatten_and_fix.py --input-dir labels/SOP_1129_a0 --output-dir labels/SOP_1129_a1
+python steps/flatten_and_fix.py --input-dir labels/SL/SL-SPL_1201_a0
+python steps/flatten_and_fix.py --input-dir labels/SR/SR_1201_a0/SR-已完成 --output-dir labels/SR/SR_1201_a1
+
 ````
 
 - 用 a1 的框裁剪出子图，命名为 原图名_序号.jpg，统一补编号前缀，放到 ocr 目录（带进度条提示）。
 
 ```python
 python steps/crop_for_ocr.py --input-dir labels/SOP_1129_a1 --output-dir labels/SOP_1129_a1_ocr
+python steps/crop_for_ocr.py --input-dir labels/SL/SL-SPL_1201_a1 --output-dir labels/SL/SL-SPL_1201_a1_ocr
+python steps/crop_for_ocr.py --input-dir labels/SR/SR_1201_a1 --output-dir labels/SR/SR_1201_a1_ocr
 ````
 
 - 遍历 ocr 子图，调用 OpenAI 模型识别，输出同名 txt；已存在则跳过（脚本运行时有进度条）。
 
 ```python
 python steps/run_ocr.py --ocr-dir labels/SOP_1129_a1_ocr --model gpt-4o --api-key sk-ITbrL7r445hqhrq9sjFpUv6ojDcj3F5rV1BNjkruA6tWPmDk --base-url https://openai.sohoyo.io/v1
+python steps/run_ocr.py --ocr-dir labels/SL/SL-SPL_1201_a1_ocr --model gpt-4o --api-key sk-ITbrL7r445hqhrq9sjFpUv6ojDcj3F5rV1BNjkruA6tWPmDk --base-url https://openai.sohoyo.io/v1
+python steps/run_ocr.py --ocr-dir labels/SR/SR_1201_a1_ocr --model gpt-4o --api-key sk-ITbrL7r445hqhrq9sjFpUv6ojDcj3F5rV1BNjkruA6tWPmDk --base-url https://openai.sohoyo.io/v1
 ````
 
 - 人工修订 txt 修改gptocr的文件 至 labels/SOP_1129_a1_ocr_fixed 主要检查图片和txt识别文本的对应关系。

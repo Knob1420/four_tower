@@ -25,7 +25,7 @@ def process_labels(input_dir: str, output_dir: str) -> None:
     flatten_dir(input_dir, "*.jpg")
 
     label_names = glob.glob(os.path.join(input_dir, "*.json"))
-    for label_name in label_names:
+    for label_name in tqdm(label_names, desc="Processing labels", unit="file"):
         with open(label_name, "r", encoding="utf-8") as f:
             label = json.load(f)
         img_name = label_name[:-5] + ".jpg"

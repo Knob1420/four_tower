@@ -59,7 +59,7 @@ def run_ocr(
                 top_p=1,
             )
             content = response.choices[0].message.content.strip()
-            print("result:\n", content)
+            # print("result:\n", content)
             with open(res_name, "w", encoding="utf-8") as f:
                 f.write(content)
         except Exception as e:
