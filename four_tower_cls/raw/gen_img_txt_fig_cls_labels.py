@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 import json
-import os, fitz, cv2
+import os, cv2
 import glob, shutil
 import random, copy
 import numpy as np
@@ -12,7 +12,7 @@ from ocr_utils import extend_lists, rects_inte_rects, rects_to_rect, rects_area
 import networkx as nx
 from itertools import compress
 import piexif, hashlib
-
+import fitz
 
 # ==============================================================================
 # 1. 配置
@@ -28,9 +28,10 @@ typed_labeled_page_dirs = {
     'OQFP': ['/mnt/data1/dy/OCR/yj/labels/total/QFP/来源内部QFN','/mnt/data1/dy/OCR/yj/labels/total/QFP/来源外部QFN'],
     'SF':['/mnt/data1/dy/OCR/yj/labels/total/SF/内部SF'],
     'SD':['/mnt/data1/dy/OCR/yj/labels/total/SD/外部SD','/mnt/data1/dy/OCR/yj/labels/total/SD/内部SD'],
-    'SOP':['/mnt/data1/dy/OCR/yj/labels/total/SOP/内部SOP','/mnt/data1/dy/OCR/yj/labels/total/SOP/来源内部QFN',
-            '/mnt/data1/dy/OCR/yj/labels/total/SOP/来源内部SD','/mnt/data1/dy/OCR/yj/labels/total/SOP/来源外部QFN',
-            '/mnt/data1/dy/OCR/yj/labels/total/SOP/来源外部QFP','/mnt/data1/dy/OCR/yj/labels/total/SOP/来源外部SD'],
+    # 'SOP':['/mnt/data1/dy/OCR/yj/labels/total/SOP/内部SOP','/mnt/data1/dy/OCR/yj/labels/total/SOP/来源内部QFN',
+    #         '/mnt/data1/dy/OCR/yj/labels/total/SOP/来源内部SD','/mnt/data1/dy/OCR/yj/labels/total/SOP/来源外部QFN',
+    #         '/mnt/data1/dy/OCR/yj/labels/total/SOP/来源外部QFP','/mnt/data1/dy/OCR/yj/labels/total/SOP/来源外部SD'],
+    'SOP':['/home/zjlab/Documents/build_LLMs/NLP_course_hf/zj-yj/train/data/内部SOP'],
     'SL':['/mnt/data1/dy/OCR/yj/labels/total/SL/内部SL/SLnew','/mnt/data1/dy/OCR/yj/labels/total/SL/内部SL/SPLnew'],
     'SR':['/mnt/data1/dy/OCR/yj/labels/total/SR/来源内部SD','/mnt/data1/dy/OCR/yj/labels/total/SR/来源内部SL'],
     'SX':['/mnt/data1/dy/OCR/yj/labels/total/SX/内部-SX-1120new'],
@@ -53,9 +54,10 @@ typed_md_dirs = {
     'OQFP': ['/mnt/data1/dy/OCR/yj/MLF_output_unique_filtered','/mnt/data1/dy/OCR/yj/外部-封装-QFN-去重_output_unique_filtered'],
     'SF':['/mnt/data1/dy/OCR/yj/内部-SF去重-未过滤_output'],
     'SD':['/mnt/data1/dy/OCR/yj/封装-SD-去重-1887_output/封装-SD-去重','/mnt/data1/dy/OCR/yj/内部-SD-去重-未过滤_output'],
-    'SOP':['/mnt/data1/dy/OCR/yj/内部_SOP_去重_output','/mnt/data1/dy/OCR/yj/MLF_output_unique_filtered',
-            '/mnt/data1/dy/OCR/yj/内部-SD-去重-未过滤_output','/mnt/data1/dy/OCR/yj/外部-封装-QFN-去重_output_unique_filtered',
-            '/mnt/data1/dy/OCR/yj/封装-QFP-去重_output','/mnt/data1/dy/OCR/yj/封装-SD-去重-1887_output/封装-SD-去重'],
+    # 'SOP':['/mnt/data1/dy/OCR/yj/内部_SOP_去重_output','/mnt/data1/dy/OCR/yj/MLF_output_unique_filtered',
+    #         '/mnt/data1/dy/OCR/yj/内部-SD-去重-未过滤_output','/mnt/data1/dy/OCR/yj/外部-封装-QFN-去重_output_unique_filtered',
+    #         '/mnt/data1/dy/OCR/yj/封装-QFP-去重_output','/mnt/data1/dy/OCR/yj/封装-SD-去重-1887_output/封装-SD-去重'],
+    'SOP':['/home/zjlab/Documents/build_LLMs/NLP_course_hf/zj-yj/train/data/内部_SOP_去重_output'],
     'SL':['/mnt/data1/dy/OCR/yj/内部-SL_pdf_unique_output','/mnt/data1/dy/OCR/yj/内部-SPL_pdf_unique_output'],
     'SR':['/mnt/data1/dy/OCR/yj/内部-SD-去重-未过滤_output','/mnt/data1/dy/OCR/yj/内部-SL_pdf_unique_output'],
     'SX':['/mnt/data1/dy/OCR/yj/内部-SX_pdf_unique_output'],
@@ -77,9 +79,10 @@ typed_doc_dirs = {
     'OQFP': ['/mnt/data1/dy/OCR/yj/MLF_pdf_unique_filtered', '/mnt/data1/dy/OCR/yj/外部-封装-QFN-去重_pdf_unique_filtered'],
     'SF':['/mnt/data1/dy/OCR/yj/内部-SF去重-未过滤'],
     'SD':['/mnt/data1/dy/OCR/yj/封装-SD-去重-1887','/mnt/data1/dy/OCR/yj/内部-SD-去重-未过滤'],
-    'SOP':['/mnt/data1/dy/OCR/yj/内部_SOP_去重','/mnt/data1/dy/OCR/yj/MLF_pdf_unique_filtered',
-            '/mnt/data1/dy/OCR/yj/内部-SD-去重-未过滤','/mnt/data1/dy/OCR/yj/外部-封装-QFN-去重_pdf_unique_filtered',
-            '/mnt/data1/dy/OCR/yj/封装-QFP-去重','/mnt/data1/dy/OCR/yj/封装-SD-去重-1887'],
+    # 'SOP':['/mnt/data1/dy/OCR/yj/内部_SOP_去重','/mnt/data1/dy/OCR/yj/MLF_pdf_unique_filtered',
+    #         '/mnt/data1/dy/OCR/yj/内部-SD-去重-未过滤','/mnt/data1/dy/OCR/yj/外部-封装-QFN-去重_pdf_unique_filtered',
+    #         '/mnt/data1/dy/OCR/yj/封装-QFP-去重','/mnt/data1/dy/OCR/yj/封装-SD-去重-1887'],
+    'SOP':['/home/zjlab/Documents/build_LLMs/NLP_course_hf/zj-yj/train/data/内部_SOP_去重'],
     'SL':['/mnt/data1/dy/OCR/yj/内部-SL_pdf_unique','/mnt/data1/dy/OCR/yj/内部-SPL_pdf_unique'],
     'SR':['/mnt/data1/dy/OCR/yj/内部-SD-去重-未过滤','/mnt/data1/dy/OCR/yj/内部-SL_pdf_unique'],
     'SX':['/mnt/data1/dy/OCR/yj/内部-SX_pdf_unique'],
@@ -101,9 +104,10 @@ typed_labeled_page_rules = {
     'OQFP': ['pdf_prefix','pdf_prefix'],
     'SF':['pdf_prefix'],
     'SD':['pdf_prefix','pdf_prefix'],
-    'SOP':['pdf_prefix_suffix','pdf_prefix',
-            'pdf_prefix','pdf_prefix',
-            'pdf_prefix','pdf_prefix'],
+    # 'SOP':['pdf_prefix_suffix','pdf_prefix',
+    #         'pdf_prefix','pdf_prefix',
+    #         'pdf_prefix','pdf_prefix'],
+    'SOP':['pdf_prefix_suffix'],
     'SL':['pdf_prefix','pdf_prefix'],
     'SR':['pdf_prefix','pdf_prefix'],
     'SX':['pdf_prefix'],
@@ -121,7 +125,7 @@ typed_labeled_page_rules = {
 
 # 🚀 修改点: 选择要处理的包类型列表
 # PKG_TYPES = ['QFP', 'OQFP', 'QFN', 'OQFN', 'SC','SF','SD','SOP','SL','SR','SX','BGA','DFN','DIP','PLCC'] 
-PKG_TYPES = ["TSR"]
+PKG_TYPES = ["SOP"]
 # 是否使用图像哈希相似度来划分数据集
 USE_HASH_SPLIT = False 
 
@@ -139,16 +143,16 @@ PROMPT_TEMPLATE = (
     f"可能的类别是: {', '.join(PKG_TYPES)} 或 NPKG (非上述任何类型)。\n\n"
 )
 # 输出的JSON文件名
-OUTPUT_FOLDER = 'img_txt_fig_cls_1210_SR'
-OUTPUT_TRAIN_JSON = f'/mnt/data1/dy/OCR/yj/labels/{OUTPUT_FOLDER}/train_{TYPES_STR}_cls.json'
-OUTPUT_VAL_JSON = f'/mnt/data1/dy/OCR/yj/labels/{OUTPUT_FOLDER}/val_{TYPES_STR}_cls.json'
+OUTPUT_FOLDER = 'img_txt_fig_cls_1224_SOP'
+OUTPUT_TRAIN_JSON = f'/home/zjlab/Documents/build_LLMs/NLP_course_hf/zj-yj/labels/{OUTPUT_FOLDER}/train_{TYPES_STR}_cls.json'
+OUTPUT_VAL_JSON = f'/home/zjlab/Documents/build_LLMs/NLP_course_hf/zj-yj/labels/{OUTPUT_FOLDER}/val_{TYPES_STR}_cls.json'
 
-OUTPUT_IMG_TXT_TRAIN_DIR = f'/mnt/data1/dy/OCR/yj/labels/{OUTPUT_FOLDER}/img_txt_cls/train'
-OUTPUT_IMG_TXT_VAL_DIR = f'/mnt/data1/dy/OCR/yj/labels/{OUTPUT_FOLDER}/img_txt_cls/val'
-OUTPUT_FIG_TRAIN_DIR = f'/mnt/data1/dy/OCR/yj/labels/{OUTPUT_FOLDER}/fig_cls/train'
-OUTPUT_FIG_VAL_DIR = f'/mnt/data1/dy/OCR/yj/labels/{OUTPUT_FOLDER}/fig_cls/val'
-OUTPUT_GFIG_TRAIN_DIR = f'/mnt/data1/dy/OCR/yj/labels/{OUTPUT_FOLDER}/gfig_cls/train'
-OUTPUT_GFIG_VAL_DIR = f'/mnt/data1/dy/OCR/yj/labels/{OUTPUT_FOLDER}/gfig_cls/val'
+OUTPUT_IMG_TXT_TRAIN_DIR = f'/home/zjlab/Documents/build_LLMs/NLP_course_hf/zj-yj/labels/{OUTPUT_FOLDER}/img_txt_cls/train'
+OUTPUT_IMG_TXT_VAL_DIR = f'/home/zjlab/Documents/build_LLMs/NLP_course_hf/zj-yj/labels/{OUTPUT_FOLDER}/img_txt_cls/val'
+OUTPUT_FIG_TRAIN_DIR = f'/home/zjlab/Documents/build_LLMs/NLP_course_hf/zj-yj/labels/{OUTPUT_FOLDER}/fig_cls/train'
+OUTPUT_FIG_VAL_DIR = f'/home/zjlab/Documents/build_LLMs/NLP_course_hf/zj-yj/labels/{OUTPUT_FOLDER}/fig_cls/val'
+OUTPUT_GFIG_TRAIN_DIR = f'/home/zjlab/Documents/build_LLMs/NLP_course_hf/zj-yj/labels/{OUTPUT_FOLDER}/gfig_cls/train'
+OUTPUT_GFIG_VAL_DIR = f'/home/zjlab/Documents/build_LLMs/NLP_course_hf/zj-yj/labels/{OUTPUT_FOLDER}/gfig_cls/val'
 
 for pkg_type in PKG_TYPES + ['NPKG']: 
     os.makedirs(os.path.join(OUTPUT_IMG_TXT_TRAIN_DIR, pkg_type), exist_ok=True)
@@ -354,7 +358,7 @@ def main():
         else:
             print(f"[Warning] 未在 'typed_doc_dirs' 中找到 {pkg_type} 的配置")
             
-    all_md_dirs = list(set(all_md_dirs)) # 去重
+    all_doc_dirs = list(set(all_doc_dirs)) # 去重
 
     # --- 步骤 2: 查找所有md文件 ---
     print("正在查找所有 .md 文件...")
@@ -500,7 +504,6 @@ def main():
                 grouped_fig_rrects = np.array([rects_to_rect(np.array([fig_dets[i_fig_det]['rrect'] for i_fig_det in g_comp])).tolist() for g_comp in g_comps]).reshape(-1, 4)
             except:
                 print(sample['doc_name'])
-                vvvv
             # print(grouped_fig_rrects)
             gfig_inte_x_min, gfig_inte_y_min, gfig_inte_x_max, gfig_inte_y_max, \
                 gfig_inte_area, gfig_inte_valid = rects_inte_rects(grouped_fig_rrects, grouped_fig_rrects, return_valid=True)

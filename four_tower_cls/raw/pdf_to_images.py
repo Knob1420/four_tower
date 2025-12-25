@@ -13,9 +13,14 @@ Created on Wed Oct 15 16:23:45 2025
 @author: HP
 """
 import os,glob,shutil
+static_dir = "static/"
+if not os.path.exists(static_dir):
+    os.makedirs(static_dir)
 import numpy as np
 import re
 import fitz
+print("fitz 模块路径：", fitz.__file__)
+print("fitz 版本：", getattr(fitz, '__version__', '无版本信息'))
 from PIL import Image
 import logging
 import traceback
@@ -75,8 +80,8 @@ def pdf_to_images(pdf_path,output_dir, img_max_side_len=6000):
     # logger.info(f"成功转化：{pdf_path}")
 
 if __name__ == "__main__":
-    input_pdf = 'D:/云尖器件/QFP/QFP-外部-598/封装-QFP-去重'
-    output_root_dir = "D:/云尖器件/QFP/外部-输入图片"
+    input_pdf = '/home/zjlab/Documents/build_LLMs/NLP_course_hf/zj-yj/train/data/内部_SOP_去重'
+    output_root_dir = "/home/zjlab/Documents/build_LLMs/NLP_course_hf/zj-yj/train/data/output/SOP"
     pdf_paths = [os.path.abspath(name) for name in sorted(glob.glob(os.path.join(input_pdf, '**/*'), recursive=True)) if name.lower().endswith(('.pdf', '.xps'))]
     for pdf_path in pdf_paths:
         relative_dir = os.path.relpath(os.path.dirname(pdf_path),os.path.abspath(input_pdf))
